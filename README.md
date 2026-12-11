@@ -56,3 +56,12 @@ application states in a transaction-like manner.
 ## Reporting issues and Contributing
 
 Please read our [Contributor guidelines](CONTRIBUTING.md) before reporting an issue or creating a pull request.
+
+## 検証コマンド
+
+- `bash scripts/verify.sh config` — `node --check karma.conf.js`
+- `bash scripts/verify.sh test` — `yarn test`
+
+PRの静的検証にはNode.js 22を使います。既存テストを実行する場合は既存のTypeScript、Yarn、Karma用ブラウザを準備してください。静的検証の成功でブラウザの挙動の検証を代替することはできません。
+
+最後の引数で対象の完全なSHAを指定できます。結果には実行SHA、コマンド、終了コードを記録します。
